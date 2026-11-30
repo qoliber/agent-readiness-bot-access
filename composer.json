@@ -1,0 +1,49 @@
+{
+    "name": "qoliber/agent-readiness-bot-access",
+    "description": "Qoliber Agent Readiness. Audit AI crawler rules, Content Signals, and Web Bot Auth discovery.",
+    "type": "magento2-module",
+    "version": "1.1.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "qoliber",
+            "email": "extensions@qoliber.com",
+            "homepage": "https://qoliber.com"
+        }
+    ],
+    "homepage": "https://github.com/qoliber/agent-readiness-bot-access",
+    "support": {
+        "email": "extensions@qoliber.com",
+        "issues": "https://github.com/qoliber/agent-readiness-bot-access/issues",
+        "source": "https://github.com/qoliber/agent-readiness-bot-access",
+        "docs": "https://github.com/qoliber/ai-readiness-audit/tree/main/docs",
+        "security": "https://security.qoliber.com"
+    },
+    "keywords": [
+        "magento",
+        "magento2",
+        "mage-os",
+        "ai",
+        "ai-agents",
+        "agent-readiness",
+        "robots",
+        "web-bot-auth"
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "magento/framework": "^103.0",
+        "qoliber/agent-readiness-audit": "^1.1"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Qoliber\\AgentReadinessBotAccess\\": ""
+        },
+        "exclude-from-classmap": [
+            "Test/"
+        ]
+    },
+    "minimum-stability": "stable"
+}

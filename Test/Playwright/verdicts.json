@@ -1,0 +1,26 @@
+{
+    "$comment": "What each check of this package must report for each loopback test storefront of the qoliber/agent-readiness-audit Playwright suite (fixtures/storefront.ts). scanner-protocol.spec.ts reads this file for every installed check package.",
+    "checks": {
+        "ai_bot_rules": {
+            "complete": "pass",
+            "partial": "fail",
+            "empty": "fail",
+            "incomplete": "unverified",
+            "slow": "unverified"
+        },
+        "content_signals": {
+            "complete": "pass",
+            "partial": "warning",
+            "empty": "fail",
+            "incomplete": "unverified",
+            "slow": "unverified"
+        },
+        "web_bot_auth": {
+            "complete": "pass",
+            "partial": "warning",
+            "empty": "informational",
+            "incomplete": "unverified",
+            "slow": "unverified"
+        }
+    }
+}
